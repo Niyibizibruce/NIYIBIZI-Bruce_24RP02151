@@ -1,10 +1,11 @@
 # Final Year Project (FYP) Management System
 
-[![CI](https://github.com//NIYIBIZIBRUCE/NIYIBIZI-BRUCE_24RP02151/actions/workflows/ci.yml/badge.svg)](https://github.com/NIYIBIZIBRUCE/NIYIBIZI-BRUCE_24RP02151/actions/workflows/ci.yml)
+
 
 A full-stack web application for managing the Final Year Project lifecycle at **RP Musanze College**: proposal submission, lecturer supervision, Head of Department (HOD) approval, and AI-assisted duplicate-proposal detection. It implements the *System Requirements and Workflow Specification (v1.0)*.
 
-> **Replace `OWNER/REPO`** in the badge above with your GitHub username and repository name (or delete the badge line).
+
+
 
 ## Features
 
