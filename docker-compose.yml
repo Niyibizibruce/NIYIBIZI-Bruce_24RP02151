@@ -1,0 +1,26 @@
+# docker compose up --build   ->   http://localhost:4000
+services:
+  app:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      NODE_ENV: production
+      JWT_SECRET: ${JWT_SECRET:?Create a .env file (see .env.example) and set JWT_SECRET}
+      SEED_DEMO_DATA: ${SEED_DEMO_DATA:-true}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      AI_SERVICE_URL: http://ai-service:8001
+      SQLITE_PATH: /data/fyp.sqlite
+    volumes:
+      - fyp-data:/data
+    depends_on:
+      - ai-service
+    restart: unless-stopped
+
+  ai-service:
+    build: ./ai-service
+    restart: unless-stopped
+
+volumes:
+  fyp-data:

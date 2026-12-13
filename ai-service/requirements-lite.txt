@@ -1,0 +1,5 @@
+# Lightweight install (used by the Docker image): FastAPI server + built-in TF-IDF cosine engine.
+# For semantic embeddings (all-MiniLM-L6-v2) install requirements.txt instead (large: PyTorch).
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0

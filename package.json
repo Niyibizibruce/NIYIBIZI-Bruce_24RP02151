@@ -1,0 +1,17 @@
+{
+  "name": "fyp-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Final Year Project (FYP) Management System: React SPA, Node/Express API and Python AI duplicate detection",
+  "license": "MIT",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "setup": "npm --prefix backend ci && npm --prefix frontend ci --include=dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "quickstart": "npm run setup && npm run build && npm start",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test"
+  }
+}
